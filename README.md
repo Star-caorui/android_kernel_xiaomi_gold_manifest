@@ -30,8 +30,8 @@ from scratch.
 
 | | |
 | --- | --- |
-| GKI build (`GKI_BUILD` in `build_mgk_64_k66.sh`) | 16867777 |
-| `kernel-6.6` (`default.xml`) | `android15-6.6-2026-10_r3`, its source |
+| GKI build (`GKI_BUILD` in `build_mgk_64_k66.sh`) | 17089347 |
+| `kernel-6.6` (`default.xml`) | `android15-6.6-2026-10_r5`, its source |
 
 To move to another build: `./fetch-gki.sh <build id> /tmp/x` prints its `gki.sha256` lines; add them, drop the
 oldest build's (it keeps the two newest), and change `GKI_BUILD` and the `kernel-6.6` tag with them.

@@ -21,7 +21,7 @@
 # scripts, which this applies for the build and takes back after, so the synced projects stay as repo made them.
 set -euo pipefail
 ROOT=$(cd "$(dirname "$(readlink -f "$0")")/.." && pwd); M=$ROOT/manifest
-GKI_BUILD=16867777
+GKI_BUILD=17089347
 DIST=$ROOT/out/mgk_64_k66/dist
 G=$ROOT/out/gki/$GKI_BUILD
 P=$M/prebuilt-gki

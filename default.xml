@@ -16,8 +16,8 @@
     <linkfile src="kleaf/bazel.WORKSPACE" dest="WORKSPACE" />
   </project>
   <project path="build/bazel_common_rules" name="platform/build/bazel_common_rules" groups="ddk" />
-  <!-- the source of the GKI build build_mgk_64_k66.sh takes (GKI_BUILD, 16867777); change them together -->
-  <project path="kernel-6.6" name="kernel/common" revision="refs/tags/android15-6.6-2026-10_r3" clone-depth="1" />
+  <!-- the source of the GKI build build_mgk_64_k66.sh takes (GKI_BUILD, 17089347); change them together -->
+  <project path="kernel-6.6" name="kernel/common" revision="refs/tags/android15-6.6-2026-10_r5" clone-depth="1" />
   <!-- Uncomment for local testing only -->
   <!-- project path="kernel/tests" name="kernel/tests" revision="main-kernel" clone-depth="1" / -->
   <project path="kernel/configs" name="kernel/configs" revision="main"/>
